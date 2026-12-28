@@ -303,7 +303,7 @@ overrides:
   string-width: 8.2.2
   strip-ansi: 7.2.0
   tmp: 0.2.7
-  vite: 8.3.4
+  vite: 8.3.7
   which@>=4: 7.0.0
   zod: 3.25.76
   zod-to-json-schema: 3.25.2
@@ -372,7 +372,7 @@ importers:
         version: 5.0.5(vitest@5.0.5)
       '@vitiate/core':
         specifier: 'catalog:'
-        version: 0.3.1(typescript@7.1.0-dev.20261015.1)(vite@8.3.4(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.0.5)
+        version: 0.3.1(typescript@7.1.0-dev.20261015.1)(vite@8.3.7(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.0.5)
       fast-check:
         specifier: 'catalog:'
         version: 4.10.2
@@ -399,10 +399,10 @@ importers:
         version: 7.1.0-dev.20261015.1
       vitest:
         specifier: 'catalog:'
-        version: 5.0.5(patch_hash=fcb822ac1e1f16d6a08bc2fafd2a304772eeec56a5a3fde187e0da0e0f8190c8)(@types/node@26.6.5)(@vitest/coverage-v8@5.0.5)(@vitest/ui@5.0.5)(vite@8.3.4(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
+        version: 5.0.5(patch_hash=fcb822ac1e1f16d6a08bc2fafd2a304772eeec56a5a3fde187e0da0e0f8190c8)(@types/node@26.6.5)(@vitest/coverage-v8@5.0.5)(@vitest/ui@5.0.5)(vite@8.3.7(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
       vitiate:
         specifier: 'catalog:'
-        version: 0.3.1(typescript@7.1.0-dev.20261015.1)(vite@8.3.4(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.0.5)
+        version: 0.3.1(typescript@7.1.0-dev.20261015.1)(vite@8.3.7(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.0.5)
 
 packages:
 
@@ -502,28 +502,6 @@ packages:
 
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
-
-  '@maschwenk/tsrslint-darwin-arm64@0.1.5':
-    resolution: {integrity: sha512-+Oo+pDhzJBmG+sEtdVkh0fuLJyOEc6JWR7JZY1fatTAubW/xG4Dn8iKfZJsnM/mbTeqboxSCHMJMhI1Y4aztdA==}
-    cpu: [arm64]
-    os: [darwin]
-
-  '@maschwenk/tsrslint-linux-arm64@0.1.5':
-    resolution: {integrity: sha512-eih0aiQn0C6l2r2W2X7dTRHaHrk3OZ/Uy6KZVmaNPJaJ3KlIq/RGq5Hc102JK0KPnICFItqhhk2GTuZBlbmxkw==}
-    cpu: [arm64]
-    os: [linux]
-    libc: [glibc]
-
-  '@maschwenk/tsrslint-linux-x64@0.1.5':
-    resolution: {integrity: sha512-RW3zdTGuaVanGiJcKEF9lgEMVu4S66QbJ1Cs6FDmzcy3b/jpV9qhaZmZwxfOu1amJbcqv7yUAvOPRxv8JB/+WQ==}
-    cpu: [x64]
-    os: [linux]
-    libc: [glibc]
-
-  '@maschwenk/tsrslint@0.1.5':
-    resolution: {integrity: sha512-CLTFQR8qpa5aIUri7Zash8OM2vMtYzCNw0Y4BVOeSz3xtj3bO6T9BqUzghYxrtX0Mu/7oRG6+PMWadHE1kRCFA==}
-    engines: {node: '>=18'}
-    hasBin: true
 
   '@modelcontextprotocol/client@2.4.0':
     resolution: {integrity: sha512-LgrD2OphHuG12vfKFKz6SOnq7bKHQmhGJIAYdD+MZBn2npHEyry6uD8zvktodtl5CQM85MO0anUyD9JwmUmxww==}
@@ -1122,6 +1100,7 @@ packages:
   '@termless/core@0.11.0':
     resolution: {integrity: sha512-/Yqqcg5rcLHfMnFOstGD4kZB5+XygVtHVGRpjKcG8li72iwaFYuWe9q0bO/SKMa65LOXGfjsouRRkA7tdnBv+g==}
     engines: {bun: '>=1.0.0', node: '>=23.6.0'}
+    deprecated: Opening an untrusted recording could write files or run commands. Update to 0.15.3.
     peerDependencies:
       '@termless/ghostty': ^0.11.0
       node-pty: '>=1.0.0'
@@ -1272,7 +1251,7 @@ packages:
     resolution: {integrity: sha512-xLL3lkDegJZw+MGoGaCCsFayDZthGgpAtr3Vziyfc4p7xH89K7KRPcRBBh/kEYm0Aqkt5DtTmkYpBtRV/FrHZg==}
     peerDependencies:
       msw: ^2.4.9 || ^3.0.0
-      vite: 8.3.4
+      vite: 8.3.7
     peerDependenciesMeta:
       msw:
         optional: true
@@ -1297,7 +1276,7 @@ packages:
     resolution: {integrity: sha512-VFej4WEPuOsenIfMEROl0CkvPeZNZXYtL+p5XQEukoRCkWhVYZNlEHcNTysyzDpvQz7+gGM6LzJQZ9lkh5yzJw==}
     engines: {node: '>= 18'}
     peerDependencies:
-      vite: 8.3.4
+      vite: 8.3.7
       vitest: '>=3.1.0'
 
   '@vitiate/engine-darwin-arm64@0.3.1':
@@ -1367,6 +1346,11 @@ packages:
 
   ajv-formats@3.0.1:
     resolution: {integrity: sha512-8iUql50EUR+uUcdRQ3HDqa6EVyo3docL8g5WJ3FNcWmu62IbkGUue/pEyLBW8VGKKucTPgqeks4fIU1DA4yowQ==}
+    peerDependencies:
+      ajv: ^8.0.0
+    peerDependenciesMeta:
+      ajv:
+        optional: true
 
   ajv@8.20.0:
     resolution: {integrity: sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA==}
@@ -1446,8 +1430,8 @@ packages:
     resolution: {integrity: sha512-tJtZBBHA6vjIAaF6EnIaq6laBBP9aq/Y3ouVJjEfoHbRBcHBAHYcMh/w8LDrk2PvIMMq8gmopa5D4V8RmbrxGw==}
     engines: {node: '>= 0.10'}
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   debug@4.4.3:
@@ -1833,8 +1817,11 @@ packages:
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
+      oxlint-tsgolint: '>=7.0.2003'
       vite-plus: '*'
     peerDependenciesMeta:
+      oxlint-tsgolint:
+        optional: true
       vite-plus:
         optional: true
 
@@ -2011,8 +1998,8 @@ packages:
   undici-types@8.9.0:
     resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
 
-  undici@7.30.2:
-    resolution: {integrity: sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==}
+  undici@7.30.5:
+    resolution: {integrity: sha512-i3Q7zyqV+qOwVSWUtILr0mXTQt0oUevFobbyCKiQ2MZKgYufbel4+RtdTcfvFt89g0kIaLkTzuYsNZNrUNnwHA==}
     engines: {node: '>=20.18.1'}
 
   universal-user-agent@7.0.3:
@@ -2038,13 +2025,13 @@ packages:
     resolution: {integrity: sha512-BNGbWLfd0eUPabhkXUVm0j8uuvREyTh5ovRa/dyow/BqAbZJyC+5fU+IzQOzmAKzYqYRAISoRhdQr3eIZ/PXqg==}
     engines: {node: '>= 0.8'}
 
-  vite@8.3.4:
-    resolution: {integrity: sha512-IftLE8phJhdNRIGNEV4JCCvfNScoZQVfcXaN8TQropWGJtOHcu+iAB9pHcuGvmEb/kddw0LBe/jS8ztdC6xdiQ==}
+  vite@8.3.7:
+    resolution: {integrity: sha512-oxh0dMxrayBr33ScJvvBJ2HBQ2jc1TBrXKR2NyL/MJ9WPuX19mN2DXWUmywKdyw5RFVQBo8hmtb2FMC0LHrnng==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
       '@types/node': ^20.19.0 || >=22.12.0
-      '@vitejs/devtools': ^0.7.1
+      '@vitejs/devtools': ^0.7.1 || ^0.8.0
       esbuild: ^0.27.0 || ^0.28.0
       jiti: '>=1.21.0'
       less: ^4.0.0
@@ -2097,7 +2084,7 @@ packages:
       '@vitest/ui': 5.0.5
       happy-dom: '*'
       jsdom: '*'
-      vite: 8.3.4
+      vite: 8.3.7
     peerDependenciesMeta:
       '@edge-runtime/vm':
         optional: true
@@ -2301,25 +2288,10 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@maschwenk/tsrslint-darwin-arm64@0.1.5':
-    optional: true
-
-  '@maschwenk/tsrslint-linux-arm64@0.1.5':
-    optional: true
-
-  '@maschwenk/tsrslint-linux-x64@0.1.5':
-    optional: true
-
-  '@maschwenk/tsrslint@0.1.5':
-    optionalDependencies:
-      '@maschwenk/tsrslint-darwin-arm64': 0.1.5
-      '@maschwenk/tsrslint-linux-arm64': 0.1.5
-      '@maschwenk/tsrslint-linux-x64': 0.1.5
-
   '@modelcontextprotocol/client@2.4.0':
     dependencies:
       '@modelcontextprotocol/core': 2.4.0
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       eventsource: 3.0.7
       eventsource-parser: 3.1.1
       jose: 6.2.12
@@ -2334,7 +2306,7 @@ snapshots:
       eventsource-parser: 3.1.1
       express: 5.3.0(supports-color@7.2.0)
       jose: 6.2.12
-      undici: 7.30.2
+      undici: 7.30.5
       yaml: 2.9.1
       zod: 3.25.76
     transitivePeerDependencies:
@@ -2358,7 +2330,7 @@ snapshots:
       ajv-formats: 3.0.1
       content-type: 2.1.0
       cors: 2.8.6
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       eventsource: 3.0.7
       eventsource-parser: 3.1.1
       express: 5.3.0(supports-color@7.2.0)
@@ -2814,7 +2786,7 @@ snapshots:
       obug: 3.0.0
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 5.0.5(patch_hash=fcb822ac1e1f16d6a08bc2fafd2a304772eeec56a5a3fde187e0da0e0f8190c8)(@types/node@26.6.5)(@vitest/coverage-v8@5.0.5)(@vitest/ui@5.0.5)(vite@8.3.4(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
+      vitest: 5.0.5(patch_hash=fcb822ac1e1f16d6a08bc2fafd2a304772eeec56a5a3fde187e0da0e0f8190c8)(@types/node@26.6.5)(@vitest/coverage-v8@5.0.5)(@vitest/ui@5.0.5)(vite@8.3.7(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
 
   '@vitest/istanbul-lib-coverage@1.0.2': {}
 
@@ -2822,14 +2794,14 @@ snapshots:
     dependencies:
       '@vitest/istanbul-lib-coverage': 1.0.2
 
-  '@vitest/mocker@5.0.5(vite@8.3.4(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))':
+  '@vitest/mocker@5.0.5(vite@8.3.7(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.0.5
       estree-walker: 3.0.3
       magic-string: 1.4.3
     optionalDependencies:
-      vite: 8.3.4(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.3.7(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1)
 
   '@vitest/pretty-format@5.0.5':
     dependencies:
@@ -2846,7 +2818,7 @@ snapshots:
       pathe: 2.0.3
       sirv: 3.0.2
       tinyrainbow: 3.2.0
-      vitest: 5.0.5(patch_hash=fcb822ac1e1f16d6a08bc2fafd2a304772eeec56a5a3fde187e0da0e0f8190c8)(@types/node@26.6.5)(@vitest/coverage-v8@5.0.5)(@vitest/ui@5.0.5)(vite@8.3.4(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
+      vitest: 5.0.5(patch_hash=fcb822ac1e1f16d6a08bc2fafd2a304772eeec56a5a3fde187e0da0e0f8190c8)(@types/node@26.6.5)(@vitest/coverage-v8@5.0.5)(@vitest/ui@5.0.5)(vite@8.3.7(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
     optional: true
 
   '@vitest/utils@5.0.5':
@@ -2856,7 +2828,7 @@ snapshots:
       tinyrainbow: 3.2.0
     optional: true
 
-  '@vitiate/core@0.3.1(typescript@7.1.0-dev.20261015.1)(vite@8.3.4(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.0.5)':
+  '@vitiate/core@0.3.1(typescript@7.1.0-dev.20261015.1)(vite@8.3.7(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.0.5)':
     dependencies:
       '@optique/core': 1.1.0
       '@optique/run': 1.1.0
@@ -2868,8 +2840,8 @@ snapshots:
       ipaddr.js: 2.5.0
       magic-string: 1.4.3
       valibot: 1.5.0(typescript@7.1.0-dev.20261015.1)
-      vite: 8.3.4(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1)
-      vitest: 5.0.5(patch_hash=fcb822ac1e1f16d6a08bc2fafd2a304772eeec56a5a3fde187e0da0e0f8190c8)(@types/node@26.6.5)(@vitest/coverage-v8@5.0.5)(@vitest/ui@5.0.5)(vite@8.3.4(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
+      vite: 8.3.7(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1)
+      vitest: 5.0.5(patch_hash=fcb822ac1e1f16d6a08bc2fafd2a304772eeec56a5a3fde187e0da0e0f8190c8)(@types/node@26.6.5)(@vitest/coverage-v8@5.0.5)(@vitest/ui@5.0.5)(vite@8.3.7(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@swc/helpers'
       - typescript
@@ -2993,7 +2965,7 @@ snapshots:
       object-assign: 4.1.1
       vary: 1.1.2
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -3335,8 +3307,6 @@ snapshots:
       '@oxfmt/binding-win32-x64-msvc': 0.74.0
 
   oxlint@1.89.0:
-    dependencies:
-      oxlint-tsgolint: '@maschwenk/tsrslint@0.1.5'
     optionalDependencies:
       '@oxlint/binding-android-arm-eabi': 1.89.0
       '@oxlint/binding-android-arm64': 1.89.0
@@ -3543,7 +3513,7 @@ snapshots:
 
   undici-types@8.9.0: {}
 
-  undici@7.30.2: {}
+  undici@7.30.5: {}
 
   universal-user-agent@7.0.3: {}
 
@@ -3557,7 +3527,7 @@ snapshots:
 
   vary@1.1.2: {}
 
-  vite@8.3.4(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1):
+  vite@8.3.7(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -3570,10 +3540,10 @@ snapshots:
       jiti: 2.7.0
       yaml: 2.9.1
 
-  vitest@5.0.5(patch_hash=fcb822ac1e1f16d6a08bc2fafd2a304772eeec56a5a3fde187e0da0e0f8190c8)(@types/node@26.6.5)(@vitest/coverage-v8@5.0.5)(@vitest/ui@5.0.5)(vite@8.3.4(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1)):
+  vitest@5.0.5(patch_hash=fcb822ac1e1f16d6a08bc2fafd2a304772eeec56a5a3fde187e0da0e0f8190c8)(@types/node@26.6.5)(@vitest/coverage-v8@5.0.5)(@vitest/ui@5.0.5)(vite@8.3.7(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.0.5(vite@8.3.4(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
+      '@vitest/mocker': 5.0.5(vite@8.3.7(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -3584,7 +3554,7 @@ snapshots:
       tinybench: 6.2.2
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.3.4(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.3.7(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 26.6.5
@@ -3593,9 +3563,9 @@ snapshots:
     transitivePeerDependencies:
       - msw
 
-  vitiate@0.3.1(typescript@7.1.0-dev.20261015.1)(vite@8.3.4(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.0.5):
+  vitiate@0.3.1(typescript@7.1.0-dev.20261015.1)(vite@8.3.7(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.0.5):
     dependencies:
-      '@vitiate/core': 0.3.1(typescript@7.1.0-dev.20261015.1)(vite@8.3.4(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.0.5)
+      '@vitiate/core': 0.3.1(typescript@7.1.0-dev.20261015.1)(vite@8.3.7(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.0.5)
     transitivePeerDependencies:
       - '@swc/helpers'
       - typescript
